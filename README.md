@@ -113,36 +113,6 @@ I enjoy automating software delivery pipelines, managing cloud infrastructure, a
 
 ---
 
-## 🔹 Employee Management System
-
-**Java • Spring Boot • React • PostgreSQL**
-
-✔ CRUD Operations
-
-✔ REST APIs
-
-✔ Hibernate ORM
-
-✔ Responsive UI
-
----
-
-## 🔹 DevSecOps CI/CD Pipeline
-
-**AWS • Jenkins • Docker • Kubernetes • Terraform • SonarQube • Nexus • Trivy • Prometheus • Grafana**
-
-✔ CI/CD Pipeline
-
-✔ Docker Image Build
-
-✔ Security Scanning
-
-✔ Kubernetes Deployment
-
-✔ Monitoring Dashboard
-
----
-
 # 📈 GitHub Statistics
 
 <p align="center">
