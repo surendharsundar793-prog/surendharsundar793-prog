@@ -1,146 +1,84 @@
+<h2 align="left">Hi 👋, I'm Surendhar</h2>
 
-<h1 align="center">Hi 👋, I'm Surendhar S</h1>
-<h3 align="center">DevOps Engineer | Java & Spring Boot Developer | AWS | Kubernetes | CI/CD</h3>
+<p align="left">
+  Aspiring DevOps & Cloud Engineer | Java Full Stack Developer
+</p>
+
+<p align="left">
+  A passionate fresher focused on building practical projects in Cloud,
+  DevOps automation, Kubernetes, CI/CD, and Full Stack development.
+  I enjoy learning new technologies and implementing them through hands-on projects.
+</p>
+
+<ul>
+  <li>🌱 Currently learning and improving my skills in Cloud, DevOps and Full Stack Development.</li>
+  <li>🚀 Building hands-on projects using AWS, Docker, Kubernetes and CI/CD tools.</li>
+  <li>💻 Interested in Cloud Infrastructure, Automation and Software Development.</li>
+  <li>🤝 Open to entry-level opportunities and collaboration on technical projects.</li>
+</ul>
+
+---
+
+<h3 align="left">Skills & Technologies</h3>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ansible-000000?style=flat&logo=ansible&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" />
+</p>
+
+---
+
+<h3 align="left">GitHub Stats</h3>
 
 <p align="center">
-  <a href="https://surendhar-portfolio-web.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐 Portfolio-Visit-success?style=for-the-badge" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=surendharsundar793-prog&show_icons=true&theme=dark&hide_border=true&rank_icon=github" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=surendharsundar793-prog&layout=compact&theme=dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=surendharsundar793-prog&theme=dark&hide_border=true" />
+</p>
+
+---
+
+<h3 align="left">Connect with me</h3>
+
+<p align="left">
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://surendharr.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=googlechrome&logoColor=white" />
   </a>
   <a href="mailto:surendharsundar793@gmail.com">
-    <img src="https://img.shields.io/badge/📧 Email-Contact-red?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/surendharsundar793-prog">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 ---
 
-# 👨‍💻 About Me
-
-I'm a DevOps-focused Software Engineer with hands-on experience building, deploying, and monitoring cloud-native applications.
-
-I enjoy automating software delivery pipelines, managing cloud infrastructure, and developing backend applications using Java and Spring Boot.
-
-### What I work with
-
-- ☁️ AWS Cloud Infrastructure
-- 🐳 Docker & Kubernetes
-- 🚀 Jenkins CI/CD Pipelines
-- 🌍 Infrastructure as Code (Terraform)
-- 📊 Monitoring with Prometheus & Grafana
-- ☕ Java & Spring Boot
-- 🛢 PostgreSQL & REST APIs
-- 🐧 Linux & Bash Scripting
-
----
-
-# 🛠 Tech Stack
-
-## Programming
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-
----
-
-## Backend
-
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot)
-![Spring Security](https://img.shields.io/badge/SpringSecurity-6DB33F?style=for-the-badge&logo=springsecurity)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate)
-![REST API](https://img.shields.io/badge/REST-API-blue?style=for-the-badge)
-
----
-
-## Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-
----
-
-## Database
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-
----
-
-## DevOps & Cloud
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform)
-![Ansible](https://img.shields.io/badge/Ansible-black?style=for-the-badge&logo=ansible)
-
----
-
-## Monitoring
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana)
-
----
-
-## Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
-
----
-
-# 🚀 Featured Projects
-
-## 🔹 Linkly — URL Shortener & Analytics Platform
-
-**Java • Spring Boot • React • PostgreSQL • JWT • Spring Security**
-
-✔ User Authentication
-
-✔ URL Shortening
-
-✔ Click Analytics
-
-✔ Password Reset
-
-✔ REST APIs
-
----
-
-# 📈 GitHub Statistics
-
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=surendharsundar793-prog&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=surendharsundar793-prog&layout=compact&theme=tokyonight"/>
-
+  <img src="https://komarev.com/ghpvc/?username=surendharsundar793-prog&style=flat&color=blue" alt="Profile Views" />
 </p>
 
 <p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=surendharsundar793-prog&theme=tokyonight"/>
-
+  <i>Learning, building, and growing one project at a time 🚀</i>
 </p>
-
----
-
-# 📫 Connect With Me
-
-📧 Email: **surendharsundar793@gmail.com**
-
-💼 LinkedIn: **https://linkedin.com/in/surendhar-s-8a40b6312**
-
-🌐 Portfolio: **https://surendhar-portfolio-web.vercel.app/**
-
----
-
-<h3 align="center">
-⭐ Building Cloud-Native Applications | Automating Infrastructure | Continuous Learning ⭐
-</h3>
