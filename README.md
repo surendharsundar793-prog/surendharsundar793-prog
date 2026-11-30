@@ -1,20 +1,22 @@
 <h2 align="left">Hi 👋, I'm Surendhar</h2>
 
 <p align="left">
-  Aspiring DevOps & Cloud Engineer | Java Full Stack Developer
+  Aspiring DevOps & Cloud Engineer | Backend Developer | Software Engineer
 </p>
 
 <p align="left">
-  A passionate fresher focused on building practical projects in Cloud,
-  DevOps automation, Kubernetes, CI/CD, and Full Stack development.
-  I enjoy learning new technologies and implementing them through hands-on projects.
+  An aspiring DevOps and Cloud Engineer with hands-on experience building projects
+  in AWS, CI/CD automation, containerization, and Kubernetes. I also have a
+  foundation in Java Full Stack development and enjoy learning, implementing,
+  and troubleshooting technologies through practical projects.
 </p>
 
 <ul>
-  <li>🌱 Currently learning and improving my skills in Cloud, DevOps and Full Stack Development.</li>
-  <li>🚀 Building hands-on projects using AWS, Docker, Kubernetes and CI/CD tools.</li>
-  <li>💻 Interested in Cloud Infrastructure, Automation and Software Development.</li>
-  <li>🤝 Open to entry-level opportunities and collaboration on technical projects.</li>
+  <li>☁️ Building and deploying projects using AWS cloud services.</li>
+  <li>⚙️ Working with Docker, Kubernetes, Jenkins, Terraform, and Ansible.</li>
+  <li>🚀 Implementing CI/CD pipelines and exploring DevSecOps practices.</li>
+  <li>💻 Exploring Java, Spring Boot, React, and REST API development.</li>
+  <li>🎯 Seeking entry-level opportunities in Cloud, DevOps, or Software Engineering.</li>
 </ul>
 
 ---
@@ -62,10 +64,10 @@
 <h3 align="left">Connect with me</h3>
 
 <p align="left">
-  <a href="https://www.linkedin.com/" target="_blank">
+  <a href="https://www.linkedin.com/in/surendhar-s-8a40b6312" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://surendharr.netlify.app/" target="_blank">
+  <a href="https://surendhar-portfolio-web.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=googlechrome&logoColor=white" />
   </a>
   <a href="mailto:surendharsundar793@gmail.com">
